@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+.env.*
+data
+assets
+coverage
+*.log
+.cache
+Unselected files
+.railway

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0918" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Ludora · Ludo Royale — Kraliyet Ludo deneyimi. Zar at, taç giy." />
+    <link rel="icon" type="image/png" href="/app-icon.png" />
+    <meta property="og:title" content="Ludora · Ludo Royale" />
+    <meta property="og:description" content="Arkadaşlarınla canlı Ludo maçı, özel odalar ve lig sıralaması." />
+    <meta property="og:image" content="/profile-warm.jpg" />
+    <title>Ludora · Ludo Royale</title>
+    <style>
+      html,body{margin:0;background:#0a0918;color:#fff;overscroll-behavior:none}
+      #boot{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#2a2b2c,#14161a 70%);z-index:9999;font-family:system-ui,sans-serif}
+      #boot .b{display:flex;flex-direction:column;align-items:center;gap:18px}
+      #boot svg{filter:drop-shadow(0 0 16px rgba(198,160,99,.35));animation:bp 1.6s ease-in-out infinite}
+      #boot span{letter-spacing:.42em;font-size:11px;color:#c6a063;text-transform:uppercase}
+      @keyframes bp{0%,100%{transform:translateY(0) scale(1);opacity:1}50%{transform:translateY(-7px) scale(1.05);opacity:.75}}
+    </style>
+  </head>
+  <body>
+    <div id="boot"><div class="b">
+      <svg width="72" height="72" viewBox="0 0 64 64" fill="none"><path d="M8 46l-3-26 13 9 13-17 13 17 13-9-3 26H8z" fill="url(#g)" stroke="#ffe6a8" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 50h48v5H8z" fill="url(#g)" stroke="#ffe6a8" stroke-width="1.5"/><circle cx="32" cy="12" r="3" fill="#ffe6a8"/><circle cx="9" cy="17" r="2.4" fill="#ffe6a8"/><circle cx="55" cy="17" r="2.4" fill="#ffe6a8"/><defs><linearGradient id="g" x1="8" y1="10" x2="56" y2="55"><stop stop-color="#F1E9D8"/><stop offset=".5" stop-color="#C6A063"/><stop offset="1" stop-color="#8C6D3B"/></linearGradient></defs></svg>
+      <span>Ludora</span>
+    </div></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
